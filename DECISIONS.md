@@ -29,8 +29,8 @@
 - **Rədd edilən:** isinməsiz ölçmə; hamısını bir prosesdə ölçmək; vaxtı tracemalloc ilə ölçmək.
 - **Niyə:** ilk sınaqda Parquet snappy-nin tam oxunması `0.212 ± 0.256 s` çıxdı. Sapma ortadan böyük idi,
   çünki birinci oxuma fayl hələ ƏS keşində olmadığı üçün yavaş getdi. tracemalloc generator üsulunu
-  2.25 s-dən 7.11 s-yə qədər yavaşladır, ona görə vaxtı onunla ölçmək səhv olardı.
-  tracemalloc DuckDB-nin C++ yaddaşını görmür (5.48 MB göstərir, RSS isə ~95 MB artır), buna görə RSS-i də ölçürəm.
+  2.32 s-dən 7.12 s-yə qədər yavaşladır, ona görə vaxtı onunla ölçmək səhv olardı.
+  tracemalloc DuckDB-nin C++ yaddaşını görmür (5.48 MB göstərir, RSS isə 94.5 MB artır), buna görə RSS-i də ölçürəm.
 
 ## Q5. JSON Lines `force_ascii=False` ilə yazılır
 - **Seçim:** UTF-8 hərfləri olduğu kimi yazmaq.
