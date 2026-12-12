@@ -1,0 +1,13 @@
+# Data faylları repozitoriyaya yüklənmir
+data/
+*.csv
+*.jsonl
+*.parquet
+# kiçik nəticə cədvəli (24 sətir) sübut kimi saxlanılır
+!results/*.csv
+
+# Mühit
+.venv/
+venv/
+__pycache__/
+*.pyc
