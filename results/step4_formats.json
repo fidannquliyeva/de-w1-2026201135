@@ -1,0 +1,46 @@
+[
+  {
+    "format": "CSV (orijinal)",
+    "file": "sales_2026201135.csv",
+    "size_mb": 49.13,
+    "write_s": null,
+    "write_sd": null,
+    "read_full_s": 0.042,
+    "read_full_sd": 0.001,
+    "read_amount_s": 0.024,
+    "read_amount_sd": 0.0
+  },
+  {
+    "format": "JSON Lines",
+    "file": "sales_2026201135.jsonl",
+    "size_mb": 105.21,
+    "write_s": 3.694,
+    "write_sd": 0.091,
+    "read_full_s": 0.148,
+    "read_full_sd": 0.002,
+    "read_amount_s": 0.145,
+    "read_amount_sd": 0.003
+  },
+  {
+    "format": "Parquet (snappy)",
+    "file": "sales_2026201135.snappy.parquet",
+    "size_mb": 9.35,
+    "write_s": 0.373,
+    "write_sd": 0.021,
+    "read_full_s": 0.063,
+    "read_full_sd": 0.013,
+    "read_amount_s": 0.006,
+    "read_amount_sd": 0.0
+  },
+  {
+    "format": "Parquet (zstd)",
+    "file": "sales_2026201135.zstd.parquet",
+    "size_mb": 5.83,
+    "write_s": 0.414,
+    "write_sd": 0.023,
+    "read_full_s": 0.058,
+    "read_full_sd": 0.018,
+    "read_amount_s": 0.008,
+    "read_amount_sd": 0.0
+  }
+]

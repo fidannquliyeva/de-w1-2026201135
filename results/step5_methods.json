@@ -1,0 +1,42 @@
+{
+  "summary": [
+    {
+      "method": "generator",
+      "seconds_mean": 2.32,
+      "seconds_sd": 0.048,
+      "tracemalloc_peak_mb": 0.26,
+      "rss_peak_mb": 25.0,
+      "rss_growth_mb": 0.6
+    },
+    {
+      "method": "pandas",
+      "seconds_mean": 1.959,
+      "seconds_sd": 0.024,
+      "tracemalloc_peak_mb": 52.81,
+      "rss_peak_mb": 175.2,
+      "rss_growth_mb": 150.8
+    },
+    {
+      "method": "duckdb",
+      "seconds_mean": 0.419,
+      "seconds_sd": 0.11,
+      "tracemalloc_peak_mb": 5.48,
+      "rss_peak_mb": 118.9,
+      "rss_growth_mb": 94.5
+    }
+  ],
+  "compare": [
+    {
+      "vs": "pandas",
+      "same_groups": true,
+      "max_abs_diff": 2.421438694000244e-08,
+      "equal_after_round_2": true
+    },
+    {
+      "vs": "duckdb",
+      "same_groups": true,
+      "max_abs_diff": 2.3981556296348572e-08,
+      "equal_after_round_2": true
+    }
+  ]
+}

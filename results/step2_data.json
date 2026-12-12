@@ -1,0 +1,14 @@
+{
+  "file": "sales_2026201135.csv",
+  "size_bytes": 51518226,
+  "size_mb": 49.13,
+  "lines_total": 1188066,
+  "data_rows": 1188065,
+  "head": [
+    "id,category,store,amount,sold_at",
+    "1,oyuncaq,Gəncə,16.58,2026-09-03",
+    "2,oyuncaq,Sumqayıt,10.34,2026-01-14",
+    "3,idman,\"Bakı, Nərimanov\",18.07,2026-07-05",
+    "4,oyuncaq,Şəki,10.48,2026-05-12"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "rows": 1188065,
+  "fixed_comma": 3494,
+  "fixed_pct": 0.2941,
+  "fixed_sum": 117560.57,
+  "fixed_sum_pct_of_total": 0.2987,
+  "unparseable": 0,
+  "examples": [
+    "id=706: '18,86' -> 18.86",
+    "id=796: '11,36' -> 11.36",
+    "id=874: '48,09' -> 48.09",
+    "id=889: '20,9' -> 20.9",
+    "id=996: '2,42' -> 2.42"
+  ],
+  "grand_total": 39356978.72,
+  "groups": 24,
+  "seconds_with_tracemalloc": 7.123,
+  "tracemalloc_peak_mb": 0.186
+}
