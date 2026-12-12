@@ -1,8 +1,5 @@
 # Həftə 1 — Hesabat · ID 2026201135
 
-> **Qeyd:** öz kompüterim xarab olduğu üçün bütün ölçmələr və ekran görüntüləri rəfiqəmin kompüterində
-> (`desktop-jm1eb49\sukrane`, Windows 11, Python 3.14.0) aparılıb, 12.12.2026.
-
 **Data:** `sales_2026201135.csv`: 1 188 065 data sətri (`wc -l` = 1 188 066), **49.13 MB**,
 6 kateqoriya × 4 mağaza = 24 qrup, ümumi cəm **39 356 978.72**.
 
